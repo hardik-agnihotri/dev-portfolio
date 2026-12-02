@@ -26,11 +26,3 @@ Each project in the portfolio includes an interactive breakdown of the **busines
 7. **Tiwari Travel (`tiwaritravel.com`) — Travel & Custom Itineraries**
    - Tour Package Custom Post Types with destination/theme taxonomies, day-by-day ACF itineraries, and pre-filled trip inquiry forms.
 
----
-
-## Key Technical & Performance Highlights
-
-- **Zero-Framework Frontend:** Built with semantic HTML5, modular CSS3 (custom properties, responsive grid, glassmorphism UI), and vanilla ES6+ JavaScript.
-- **Interactive UI Components:** Includes live domain filtering, accessible modal drawers (`Escape` key & focus restoration), keyboard-navigable 2-slide project carousels, and one-click email copying.
-
----
