@@ -1,11 +1,7 @@
-# dev-portfolio
-Personal developer portfolio showcasing production WordPress &amp; WooCommerce websites across FinTech, enterprise careers, media, publishing, B2B catalogs, and travel, complete with architecture case studies and optimized WebP visuals.
-
 # Hardik Agnihotri — Developer Portfolio
 
-Personal portfolio website showcasing my production WordPress, WooCommerce, and full-stack web development work. Built intentionally without heavy frontend frameworks or CSS libraries to keep load times fast, markup clean, and maintenance straightforward.
+Personal portfolio website showcasing my production WordPress, WooCommerce, and full-stack web development work.
 
-🔗 **Live Portfolio:** [Add your deployed link here, e.g., Netlify / GitHub Pages]  
 📄 **Resume:** Included directly in the repository (`Hardik_Agnihotri_Full_Stack_Resume.docx`)  
 📧 **Contact:** hardik22oct@gmail.com
 
@@ -36,16 +32,5 @@ Each project in the portfolio includes an interactive breakdown of the **busines
 
 - **Zero-Framework Frontend:** Built with semantic HTML5, modular CSS3 (custom properties, responsive grid, glassmorphism UI), and vanilla ES6+ JavaScript.
 - **Interactive UI Components:** Includes live domain filtering, accessible modal drawers (`Escape` key & focus restoration), keyboard-navigable 2-slide project carousels, and one-click email copying.
-- **Asset Optimization:** All 14 device mockups and full-page screenshots were converted and compressed into responsive **WebP** assets, reducing total media weight by **~90%** (from ~48 MB to ~4.8 MB) while keeping UI typography crisp.
 
 ---
-
-## Project Structure
-
-```text
-Dev portfolio/
-├── index.html                                  # Semantic markup & sections
-├── style.css                                   # Custom CSS variables, layout & responsive rules
-├── script.js                                   # Case study data, filters, modal & carousel logic
-├── Hardik_Agnihotri_Full_Stack_Resume.docx     # Downloadable resume
-└── images/                                     # Compressed WebP mockups & full-page previews
